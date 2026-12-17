@@ -25,7 +25,7 @@ The Vienna Calling guides also list the roast and origins (El Salvador, Colombia
 
 ## Stack
 
-- Next.js ^16.4.6 with the App Router
+- Next.js ^16.5.2 with the App Router
 - React ^19.3.1
 - TypeScript ^6.0.3
 - Tailwind CSS ^4.3.5 through `@tailwindcss/postcss`, plus hand-written keyframe animations in `app/globals.css`
